@@ -1,0 +1,13 @@
+﻿{
+  "Id": "Bitches",
+  "DisplayName": "Good Girls!",
+  "description": "Female animal companions mod for Pathfinder: Wrath of the Righteous",
+  "Author": "a man of culture",
+  "Version": "0.1.0",
+  "ManagerVersion": "0.27.11",
+  "Requirements": [],
+  "AssemblyName": "Bitches.dll",
+  "EntryMethod": "Bitches.Mod.Init",
+  "HomePage": "",
+  "Repository": "https://github.com/dead-face/bitches"
+}
